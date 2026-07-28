@@ -2,8 +2,7 @@
 
 import { useAuth } from "@/lib/auth-context";
 import { useState, useEffect } from "react";
-
-const API_URL = "http://localhost:3000/v1";
+import { API_URL } from "@/lib/api-config";
 
 interface OrderSummary {
   totalOrders: number;

@@ -2,8 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { useAuth } from "@/lib/auth-context";
-
-const API_URL = "http://localhost:3000/v1";
+import { API_URL } from "@/lib/api-config";
 
 interface OrderItem {
   id: string;
